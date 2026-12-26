@@ -1,0 +1,190 @@
+[
+ {
+  "name": "Occupancy rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Rooms sold",
+    "default": 64.0
+   },
+   {
+    "label": "Rooms available",
+    "default": 82.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Average daily rate",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Room revenue (\u20ac)",
+    "default": 7680.0
+   },
+   {
+    "label": "Rooms sold",
+    "default": 64.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "RevPAR",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Room revenue (\u20ac)",
+    "default": 7680.0
+   },
+   {
+    "label": "Rooms available",
+    "default": 82.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Housekeeping hours",
+  "unit": "h/day",
+  "fields": [
+   {
+    "label": "Departures",
+    "default": 38.0
+   },
+   {
+    "label": "Minutes per room",
+    "default": 32.0
+   }
+  ],
+  "expr": "a*b/60"
+ },
+ {
+  "name": "Breakfast covers",
+  "unit": "covers",
+  "fields": [
+   {
+    "label": "Guests in house",
+    "default": 118.0
+   },
+   {
+    "label": "Take rate (%)",
+    "default": 72.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Direct booking share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Direct bookings",
+    "default": 41.0
+   },
+   {
+    "label": "Total bookings",
+    "default": 64.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "OTA commission cost",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "OTA revenue (\u20ac)",
+    "default": 3960.0
+   },
+   {
+    "label": "Commission (%)",
+    "default": 17.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Length of stay",
+  "unit": "nights",
+  "fields": [
+   {
+    "label": "Room nights",
+    "default": 176.0
+   },
+   {
+    "label": "Arrivals",
+    "default": 64.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Cancellation rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Cancelled",
+    "default": 7.0
+   },
+   {
+    "label": "Bookings",
+    "default": 71.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Laundry cost monthly",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Room nights month",
+    "default": 1680.0
+   },
+   {
+    "label": "Cost per night (\u20ac)",
+    "default": 4.6
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Energy per room night",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Energy bill (\u20ac)",
+    "default": 5400.0
+   },
+   {
+    "label": "Room nights",
+    "default": 1680.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Break-even occupancy",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Fixed costs month (\u20ac)",
+    "default": 68000.0
+   },
+   {
+    "label": "Rooms",
+    "default": 82.0
+   },
+   {
+    "label": "ADR (\u20ac)",
+    "default": 120.0
+   },
+   {
+    "label": "Margin (%)",
+    "default": 78.0
+   }
+  ],
+  "expr": "a/(b*30*c*d/100)*100"
+ }
+]
